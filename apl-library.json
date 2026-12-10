@@ -1,0 +1,20 @@
+{
+  "name": "bleach",
+  "package": "bleach",
+  "version": "1.0.0",
+  "title": "مكتبة bleach للغة APL",
+  "description": "مكتبة bleach للغة APL. كلمات عربية للغة APL تلف حزمة bleach.",
+  "entry": "bleach_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bleach"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bleach"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bleach"
+}
